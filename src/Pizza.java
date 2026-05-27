@@ -47,7 +47,8 @@ public class Pizza {
     public void mostrarinformacion(){
         System.out.println("\nPizza: "+nombre);
         System.out.println("\nTamaño: "+tamano);
-        System.out.println("\nprecio; "+precio);
+        System.out.println("\nprecio: "+precio);
+        System.out.println("----------------------------");
     }
 
 }
